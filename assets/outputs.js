@@ -1,8 +1,60 @@
 // Written by scripts/update_outputs.py from OpenAlex. Do not edit by hand:
 // the next run replaces it. Who is looked up is set in data/outputs-authors.json.
 window.OUTPUTS = {
- "updated": "2026-11-12",
+ "updated": "2026-12-01",
  "items": [
+  {
+   "title": "Constructive S4 Modal Logics with The Finite Birelational Frame Property",
+   "date": "2026-11-27",
+   "type": "article",
+   "venue": "Journal of the ACM",
+   "url": "https://doi.org/10.1145/3857907",
+   "authors": [
+    "Philippe Balbiani",
+    "Martín Diéguez",
+    "David Fernández–Duque",
+    "Brett McLean"
+   ],
+   "members": [
+    "Brett McLean"
+   ]
+  },
+  {
+   "title": "Sensitivity of water column gas detection and quantification to variations in multibeam acquisition parameters",
+   "date": "2026-11-25",
+   "type": "article",
+   "venue": "Geological Survey of Denmark and Greenland (GEUS)",
+   "url": "https://doi.org/10.22008/gpub/38982",
+   "authors": [
+    "Sunny Singhroha",
+    "Ole Rønø Clausen",
+    "Lasse Tésik Prins",
+    "Ioana  Popescu",
+    "Bjarke Koldsø Mortensen",
+    "Troels Skovrup Hansen",
+    "Vlad Lazar",
+    "Flemming Allan  Christensen",
+    "Paul Cornils Knutz",
+    "Katrine Juul Andresen"
+   ],
+   "members": [
+    "Vlad Lazar"
+   ]
+  },
+  {
+   "title": "Ordinal analysis of well-ordering principles, well quasi-orders closure properties, and Σn-collection schema",
+   "date": "2026-11-13",
+   "type": "article",
+   "venue": "Journal of Mathematical Logic",
+   "url": "https://doi.org/10.1142/s0219061326500157",
+   "authors": [
+    "Gabriele Buriola",
+    "Andreas Weiermann"
+   ],
+   "members": [
+    "Andreas Weiermann"
+   ]
+  },
   {
    "title": "RECURSIVELY PROVABLE DILATORS",
    "date": "2026-11-06",
@@ -36,7 +88,7 @@ window.OUTPUTS = {
    "title": "A Reflection Calculus for Bar Induction and the Linearity of Consistency Strength Ordering",
    "date": "2026-10-14",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2610.20115",
    "authors": [
     "Fedor Pakhomov",
@@ -45,36 +97,6 @@ window.OUTPUTS = {
    "members": [
     "Fedor Pakhomov",
     "Vlad Lazar"
-   ]
-  },
-  {
-   "title": "Constructive S4 modal logics with the finite birelational frame property",
-   "date": "2026-10-10",
-   "type": "article",
-   "venue": "Journal of the ACM",
-   "url": "https://doi.org/10.1145/3857907",
-   "authors": [
-    "Philippe Balbiani",
-    "Martín Diéguez",
-    "David Fernández–Duque",
-    "Brett McLean"
-   ],
-   "members": [
-    "Brett McLean"
-   ]
-  },
-  {
-   "title": "Ordinal Analysis of Well-Ordering Principles, Well Quasi-Orders Closure Properties, and Σ n -Collection Schema",
-   "date": "2026-10-09",
-   "type": "article",
-   "venue": "Journal of Mathematical Logic",
-   "url": "https://doi.org/10.1142/s0219061326500157",
-   "authors": [
-    "Gabriele Buriola",
-    "Andreas Weiermann"
-   ],
-   "members": [
-    "Andreas Weiermann"
    ]
   },
   {
@@ -96,7 +118,7 @@ window.OUTPUTS = {
    "title": "Infinitary provability logic",
    "date": "2026-09-21",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2609.24795",
    "authors": [
     "Mojtaba Mojtahedi",
@@ -112,7 +134,7 @@ window.OUTPUTS = {
    "title": "Medvedev logic is undecidable",
    "date": "2026-09-11",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2609.13359",
    "authors": [
     "Rodrigo Nicolau Almeida",
@@ -126,7 +148,7 @@ window.OUTPUTS = {
    "title": "Finite-tower bounds for Skolem functions",
    "date": "2026-09-11",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2609.12740",
    "authors": [
     "Andreas Weiermann"
@@ -136,10 +158,33 @@ window.OUTPUTS = {
    ]
   },
   {
+   "title": "Alexei Lvovich Semenov (on his 75th birthday)",
+   "date": "2026-08-27",
+   "type": "article",
+   "venue": "Russian Mathematical Surveys",
+   "url": "https://doi.org/10.4213/rm10324e",
+   "authors": [
+    "Arutyun Ishkhanovich Avetisyan",
+    "Nikita Yur'evich Anisimov",
+    "Lev D. Beklemishev",
+    "Aleksei Yakovlevich Belov",
+    "Alexander  Vladimirovich Gasnikov",
+    "Sergey Savostyanovich Goncharov",
+    "Yurii Leonidovich Ershov",
+    "Stepan Nikolaevich Kalmykov",
+    "Valery Vasil'evich Kozlov",
+    "Gennadii Yakovlevich Krasnikov",
+    "et al."
+   ],
+   "members": [
+    "Lev Beklemishev"
+   ]
+  },
+  {
    "title": "Lévy-Montague reflection is $Π^1_1$-conservative over $\\mathsf{WKL}_0$",
    "date": "2026-08-07",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2608.07050",
    "authors": [
     "Fedor Pakhomov"
@@ -164,7 +209,7 @@ window.OUTPUTS = {
   },
   {
    "title": "Uniform Local Tabularity in Intuitionistic Logic",
-   "date": "2026-06-28",
+   "date": "2026-06-29",
    "type": "article",
    "venue": "Electronic Proceedings in Theoretical Computer Science",
    "url": "https://doi.org/10.4204/eptcs.447.3",
@@ -177,7 +222,7 @@ window.OUTPUTS = {
   },
   {
    "title": "Coequivalence Relations and Descent in Modal Logic",
-   "date": "2026-06-28",
+   "date": "2026-06-29",
    "type": "article",
    "venue": "Electronic Proceedings in Theoretical Computer Science",
    "url": "https://doi.org/10.4204/eptcs.447.4",
@@ -193,7 +238,7 @@ window.OUTPUTS = {
    "title": "A topos for étale-finite Heyting algebras",
    "date": "2026-06-02",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2606.03861",
    "authors": [
     "Marco Abbadini",
@@ -205,10 +250,48 @@ window.OUTPUTS = {
    ]
   },
   {
+   "title": "Алексей Львович Семенов (к семидесятипятилетию со дня рождения)",
+   "date": "2026-05-31",
+   "type": "article",
+   "venue": "Успехи математических наук",
+   "url": "https://doi.org/10.4213/rm10324",
+   "authors": [
+    "Arutyun Ishkhanovich Avetisyan",
+    "Nikita Yur'evich Anisimov",
+    "Lev D. Beklemishev",
+    "Aleksei Yakovlevich Belov",
+    "Alexander  Vladimirovich Gasnikov",
+    "Sergey Savostyanovich Goncharov",
+    "Yurii Leonidovich Ershov",
+    "Stepan Nikolaevich Kalmykov",
+    "Valery Vasil'evich Kozlov",
+    "Gennadii Yakovlevich Krasnikov",
+    "et al."
+   ],
+   "members": [
+    "Lev Beklemishev"
+   ]
+  },
+  {
+   "title": "On Nash-Williams’ theorem regarding sequences with finite range",
+   "date": "2026-05-01",
+   "type": "article",
+   "venue": "Transactions of the American Mathematical Society",
+   "url": "https://doi.org/10.1090/tran/9669",
+   "authors": [
+    "Fedor Pakhomov",
+    "Giovanni Soldà"
+   ],
+   "members": [
+    "Fedor Pakhomov",
+    "Giovanni Solda"
+   ]
+  },
+  {
    "title": "Fischer-Servi logic does not have interpolation",
    "date": "2026-04-02",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2604.02082",
    "authors": [
     "Rodrigo Nicolau Almeida",
@@ -223,7 +306,7 @@ window.OUTPUTS = {
    "title": "Goodstein at the Second Threshold: An Independence Result for $ID_2$",
    "date": "2026-04-01",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2604.00771",
    "authors": [
     "Oriola Gjetaj",
@@ -237,7 +320,7 @@ window.OUTPUTS = {
    "title": "The Ouroboros Goodstein Principle",
    "date": "2026-03-20",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2603.19981",
    "authors": [
     "David Fernández–Duque",
@@ -252,7 +335,7 @@ window.OUTPUTS = {
    "title": "Speedups for Presburger Arithmetic and Real Closed Fields",
    "date": "2026-02-28",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2603.00642",
    "authors": [
     "Fedor Pakhomov",
@@ -266,7 +349,7 @@ window.OUTPUTS = {
    "title": "Superamalgamation for modal lattices via non-distributive dualities",
    "date": "2026-02-23",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2602.20380",
    "authors": [
     "Rodrigo Nicolau Almeida",
@@ -293,44 +376,6 @@ window.OUTPUTS = {
    ]
   },
   {
-   "title": "On Nash-Williams’ theorem regarding sequences with finite range",
-   "date": "2026-01-21",
-   "type": "article",
-   "venue": "Transactions of the American Mathematical Society",
-   "url": "https://doi.org/10.1090/tran/9669",
-   "authors": [
-    "Fedor Pakhomov",
-    "Giovanni Soldà"
-   ],
-   "members": [
-    "Fedor Pakhomov",
-    "Giovanni Solda"
-   ]
-  },
-  {
-   "title": "Алексей Львович Семенов (к семидесятипятилетию со дня рождения)",
-   "date": "2026-01-01",
-   "type": "article",
-   "venue": "Успехи математических наук",
-   "url": "https://doi.org/10.4213/rm10324",
-   "authors": [
-    "Arutyun Ishkhanovich Avetisyan",
-    "Nikita Yur'evich Anisimov",
-    "Lev D. Beklemishev",
-    "Aleksei Yakovlevich Belov",
-    "Alexander  Vladimirovich Gasnikov",
-    "Sergey Savostyanovich Goncharov",
-    "Yurii Leonidovich Ershov",
-    "Stepan Nikolaevich Kalmykov",
-    "Valery Vasil'evich Kozlov",
-    "Gennadii Yakovlevich Krasnikov",
-    "et al."
-   ],
-   "members": [
-    "Lev Beklemishev"
-   ]
-  },
-  {
    "title": "Transfinite induction principles and iterated reflection principles",
    "date": "2026-01-01",
    "type": "other",
@@ -345,56 +390,10 @@ window.OUTPUTS = {
    ]
   },
   {
-   "title": "Gregory Tseytin Obituary",
-   "date": "2026-01-01",
-   "type": "other",
-   "venue": "Studies in systems, decision and control",
-   "url": "https://doi.org/10.1007/978-3-032-16494-0_1",
-   "authors": [
-    "Sergei Nikolaevich Artemov",
-    "Lev D. Beklemishev",
-    "Leo Borkin",
-    "Evgeny Yakovlevich Dantsin",
-    "Yuri Gurevich",
-    "Edward A. Hirsch",
-    "Il'dar Abdullovich Ibragimov",
-    "Gene Kalmens",
-    "Dmitri Koubenski",
-    "Vladik Kreinovich",
-    "et al."
-   ],
-   "members": [
-    "Lev Beklemishev"
-   ]
-  },
-  {
-   "title": "Alexei Lvovich Semenov (on his 75th birthday)",
-   "date": "2026-01-01",
-   "type": "article",
-   "venue": "Russian Mathematical Surveys",
-   "url": "https://doi.org/10.4213/rm10324e",
-   "authors": [
-    "Arutyun Ishkhanovich Avetisyan",
-    "Nikita Yur'evich Anisimov",
-    "Lev D. Beklemishev",
-    "Aleksei Yakovlevich Belov",
-    "Alexander  Vladimirovich Gasnikov",
-    "Sergey Savostyanovich Goncharov",
-    "Yurii Leonidovich Ershov",
-    "Stepan Nikolaevich Kalmykov",
-    "Valery Vasil'evich Kozlov",
-    "Gennadii Yakovlevich Krasnikov",
-    "et al."
-   ],
-   "members": [
-    "Lev Beklemishev"
-   ]
-  },
-  {
    "title": "Esakia order-compactifications and locally Esakia spaces",
    "date": "2025-12-26",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2512.22042",
    "authors": [
     "Rodrigo Nicolau Almeida",
@@ -406,10 +405,24 @@ window.OUTPUTS = {
    ]
   },
   {
+   "title": "Generalized Higman's Theorem and iterated ideals",
+   "date": "2025-12-08",
+   "type": "preprint",
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2512.07685",
+   "authors": [
+    "Pakhomov, Fedor",
+    "Giovanni Soldà"
+   ],
+   "members": [
+    "Giovanni Solda"
+   ]
+  },
+  {
    "title": "Generalized functions with infinitesimals",
    "date": "2025-10-18",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2510.16484",
    "authors": [
     "Hans Vernaeve"
@@ -433,6 +446,21 @@ window.OUTPUTS = {
    ]
   },
   {
+   "title": "Fragments of arithmetic and cyclic proofs",
+   "date": "2025-10-03",
+   "type": "article",
+   "venue": "Sbornik Mathematics",
+   "url": "https://doi.org/10.4213/sm10276e",
+   "authors": [
+    "Lev D. Beklemishev",
+    "Daniyar Salkarbekovich Shamkanov",
+    "Ivan Nikolaevich Smirnov"
+   ],
+   "members": [
+    "Lev Beklemishev"
+   ]
+  },
+  {
    "title": "Maximum linearizations of lower sets in ℕ^{𝕞} with application to monomial ideals",
    "date": "2025-09-19",
    "type": "article",
@@ -447,10 +475,31 @@ window.OUTPUTS = {
    ]
   },
   {
+   "title": "Larisa L'vovna Maksimova (obituary)",
+   "date": "2025-09-05",
+   "type": "other",
+   "venue": "Russian Mathematical Surveys",
+   "url": "https://doi.org/10.4213/rm10246e",
+   "authors": [
+    "Sergei Nikolaevich Artemov",
+    "Lev D. Beklemishev",
+    "Sergey Savostyanovich Goncharov",
+    "Yurii Leonidovich Ershov",
+    "Sergei Pavlovich Odintsov",
+    "Vladimir Vladimirovich Rybakov",
+    "Stanislav Olegovich Speranski",
+    "Valentin Borisovich Shehtman",
+    "Veta Fedorovna Yun"
+   ],
+   "members": [
+    "Lev Beklemishev"
+   ]
+  },
+  {
    "title": "The fractal Goodstein principle",
    "date": "2025-08-20",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2508.14768",
    "authors": [
     "David Fernández–Duque",
@@ -464,7 +513,7 @@ window.OUTPUTS = {
    "title": "Structural Completeness in bi-IPC",
    "date": "2025-08-05",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2508.05682",
    "authors": [
     "Rodrigo Nicolau Almeida",
@@ -478,7 +527,7 @@ window.OUTPUTS = {
    "title": "On statistical learning of graphs",
    "date": "2025-07-17",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2507.13054",
    "authors": [
     "Vittorio Cipriani",
@@ -491,83 +540,21 @@ window.OUTPUTS = {
    ]
   },
   {
-   "title": "Ranking theories via encoded $β$-models",
-   "date": "2025-03-26",
-   "type": "preprint",
-   "venue": "arXiv (Cornell University)",
-   "url": "https://doi.org/10.48550/arxiv.2503.20470",
+   "title": "On the Reverse Mathematics of Cut-Elimination and Determinacy",
+   "date": "2025-06-20",
+   "type": "conference-paper",
+   "venue": "Lecture notes in computer science",
+   "url": "https://doi.org/10.1007/978-3-031-95908-0_29",
    "authors": [
-    "Jeon, Hanul",
-    "Lutz, Patrick",
-    "Fedor Pakhomov",
-    "James Walsh"
+    "Philipp Provenzano"
    ],
    "members": [
-    "Fedor Pakhomov"
-   ]
-  },
-  {
-   "title": "Provable Better-Quasi-Orders",
-   "date": "2025-02-28",
-   "type": "article",
-   "venue": "Notre Dame Journal of Formal Logic",
-   "url": "https://doi.org/10.1215/00294527-2024-0036",
-   "authors": [
-    "Anton Freund",
-    "Alberto Marcone",
-    "Fedor Pakhomov",
-    "Giovanni Soldà"
-   ],
-   "members": [
-    "Fedor Pakhomov",
-    "Giovanni Solda"
-   ]
-  },
-  {
-   "title": "The logic of correct models",
-   "date": "2025-01-24",
-   "type": "article",
-   "venue": "Journal of Mathematical Logic",
-   "url": "https://doi.org/10.1142/s0219061325500047",
-   "authors": [
-    "J. P. Aguilera",
-    "Fedor Pakhomov"
-   ],
-   "members": [
-    "Fedor Pakhomov"
-   ]
-  },
-  {
-   "title": "Π2-rule systems and inductive classes of Gödel algebras",
-   "date": "2025-01-14",
-   "type": "article",
-   "venue": "Annals of Pure and Applied Logic",
-   "url": "https://doi.org/10.1016/j.apal.2025.103552",
-   "authors": [
-    "Rodrigo Nicolau Almeida"
-   ],
-   "members": [
-    "Rodrigo Nicolau Almeida"
-   ]
-  },
-  {
-   "title": "FEFERMAN’S COMPLETENESS THEOREM",
-   "date": "2025-01-10",
-   "type": "article",
-   "venue": "Bulletin of Symbolic Logic",
-   "url": "https://doi.org/10.1017/bsl.2025.2",
-   "authors": [
-    "Fedor Pakhomov",
-    "Michael Rathjen",
-    "Dino Rossegger"
-   ],
-   "members": [
-    "Fedor Pakhomov"
+    "Philipp Provenzano"
    ]
   },
   {
    "title": "Лариса Львовна Максимова (некролог)",
-   "date": "2025-01-01",
+   "date": "2025-06-05",
    "type": "article",
    "venue": "Успехи математических наук",
    "url": "https://doi.org/10.4213/rm10246",
@@ -587,29 +574,48 @@ window.OUTPUTS = {
    ]
   },
   {
-   "title": "On the unification problem for $\\mathrm{GLP}$",
-   "date": "2025-01-01",
+   "title": "The logic of correct models",
+   "date": "2025-04-09",
    "type": "article",
-   "venue": "Izvestiya Mathematics",
-   "url": "https://doi.org/10.4213/im9592e",
+   "venue": "Journal of Mathematical Logic",
+   "url": "https://doi.org/10.1142/s0219061325500047",
    "authors": [
-    "Lev D. Beklemishev"
+    "Juan P. Aguilera",
+    "Fedor Pakhomov"
    ],
    "members": [
-    "Lev Beklemishev"
+    "Fedor Pakhomov"
    ]
   },
   {
-   "title": "On the Reverse Mathematics of Cut-Elimination and Determinacy",
-   "date": "2025-01-01",
-   "type": "conference-paper",
-   "venue": "Lecture notes in computer science",
-   "url": "https://doi.org/10.1007/978-3-031-95908-0_29",
+   "title": "Ranking theories via encoded $β$-models",
+   "date": "2025-03-26",
+   "type": "preprint",
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2503.20470",
    "authors": [
-    "Philipp Provenzano"
+    "Hanul Jeon",
+    "Lutz, Patrick",
+    "Fedor Pakhomov",
+    "James Walsh"
    ],
    "members": [
-    "Philipp Provenzano"
+    "Fedor Pakhomov"
+   ]
+  },
+  {
+   "title": "Automatic Structures and the Problem of Natural Well-orderings",
+   "date": "2025-03-08",
+   "type": "book-chapter",
+   "venue": "Trends in mathematics",
+   "url": "https://doi.org/10.1007/978-3-031-86319-6_9",
+   "authors": [
+    "Lev D. Beklemishev",
+    "Fedor Pakhomov"
+   ],
+   "members": [
+    "Fedor Pakhomov",
+    "Lev Beklemishev"
    ]
   }
  ]
